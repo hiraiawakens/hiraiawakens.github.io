@@ -1,0 +1,12 @@
+{
+    "server":  "advance",
+    "versionName":  "0.1.0",
+    "versionCode":  6,
+    "tag":  "v0.1.0-b6",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b6/HiraiAwakens-0.1.0-b6.apk",
+    "sha256":  "10ab6dd2837f4085dd4c994ed0e2961e029645146ea9a96aaac3a96d5c6825fc",
+    "size":  253078540,
+    "minVersionCode":  0,
+    "notes":  "- the game always plays in landscape feat: pre-release testing happens on the Advance server (Production opens at version 1.0)",
+    "publishedUtc":  "2026-11-28T04:27:20Z"
+}
