@@ -1,0 +1,12 @@
+{
+    "server":  "dev",
+    "versionName":  "0.1.0",
+    "versionCode":  4,
+    "tag":  "v0.1.0-b4",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b4/HiraiAwakens-0.1.0-b4.apk",
+    "sha256":  "c0d61ae1f9b473589f74e3d2c0b2a920fdab9f2816a11af206c26b7bec72ba4d",
+    "size":  253074516,
+    "minVersionCode":  0,
+    "notes":  "",
+    "publishedUtc":  "2026-11-28T03:15:18Z"
+}
