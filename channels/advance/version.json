@@ -1,12 +1,12 @@
 {
     "server":  "advance",
     "versionName":  "0.1.0",
-    "versionCode":  8,
-    "tag":  "v0.1.0-b8",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b8/HiraiAwakens-0.1.0-b8.apk",
-    "sha256":  "7816551bca98e40ee6c4dc9639624d28c6d082cace8f318ff017b57c4ad41b7c",
-    "size":  253455953,
+    "versionCode":  9,
+    "tag":  "v0.1.0-b9",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b9/HiraiAwakens-0.1.0-b9.apk",
+    "sha256":  "ea20eb5adcca6783c66af0f62f076f2137476a9f727574ea10cdf5be3d23f0e9",
+    "size":  254031518,
     "minVersionCode":  0,
-    "notes":  "- new battle flow with a ban roulette, turn-based draft, blind positioning and a VS loading screen feat: new victory / defeat page with rank stars, EXP bars, chest prizes and the MVP, plus a Battle Stats page feat: surrender from round 3 onwards feat: tap any Hirai in battle to see its live stats, held item, passive and cards, with its number, Grade, personality and EXP fix: holding a card in battle shows a smaller preview right above it",
-    "publishedUtc":  "2026-11-28T19:30:19Z"
+    "notes":  "- new players get a guided tutorial: choose one of three starter teams, then learn to draft, place and fight in a practice battle\n- the three starter teams are fixed, and every starter Hirai has the same stats\n- preview a starter team\u0027s six Hirai (Summary and Skills) before choosing\n- skipping the tutorial shows the six Hirai you chose\n- Ranked opens at Player Level 2\n- reopening the app takes you back into a battle that\u0027s still going, with the rounds you missed played first\n- being disconnected from a battle for 3 minutes counts as a defeat, including during ban, draft and positioning\n- rejoining a battle that\u0027s already started shows the VS screen first\n- and 2 more",
+    "publishedUtc":  "2026-11-30T12:03:52Z"
 }
