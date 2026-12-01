@@ -1,12 +1,12 @@
 {
     "server":  "dev",
     "versionName":  "0.1.0",
-    "versionCode":  11,
-    "tag":  "v0.1.0-b11",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b11/HiraiAwakens-0.1.0-b11.apk",
-    "sha256":  "1b1995e258e2e80974556bb868f1cd570e49972ca8e31841a9d800a066f128dd",
-    "size":  255177602,
+    "versionCode":  12,
+    "tag":  "v0.1.0-b12",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b12/HiraiAwakens-0.1.0-b12.apk",
+    "sha256":  "b521b661da7146a92112f5ece67730377917315ed2a3b66799d8151a017b7365",
+    "size":  255179514,
     "minVersionCode":  0,
-    "notes":  "- both teams\u0027 synergy panels are open at the start of every battle\n- messages with nothing attached can be marked as read, and stay in your Mail until they expire\n- new mail shows on the Mail badge whenever you return to Home\n- a Hirai you\u0027re given as a gift says \"Obtained as a gift\" in its Activity",
-    "publishedUtc":  "2026-12-01T09:36:20Z"
+    "notes":  "- Ranked sits in the middle of the mode cards\n- signing out in Settings signs you out on every server, so the next account doesn\u0027t inherit the old one\u0027s servers\n- the Road to Mythwyrm opens with Ranked at Player Level 2 — the rank tile is hidden until then and PLAY takes its space",
+    "publishedUtc":  "2026-12-01T11:35:04Z"
 }
