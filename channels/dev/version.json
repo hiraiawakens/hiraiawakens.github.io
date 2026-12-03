@@ -1,12 +1,12 @@
 {
     "server":  "dev",
     "versionName":  "0.1.0",
-    "versionCode":  13,
-    "tag":  "v0.1.0-b13",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b13/HiraiAwakens-0.1.0-b13.apk",
-    "sha256":  "ba01fc29e5f263101e5fbc95a1937c16b968eda6dc541497b2b862ceffc1da42",
-    "size":  256227583,
+    "versionCode":  14,
+    "tag":  "v0.1.0-b14",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b14/HiraiAwakens-0.1.0-b14.apk",
+    "sha256":  "a03f941a3122c12975fdd212e9c6978b8f8eaf20cc37eac96ec1f23c77b80564",
+    "size":  257142716,
     "minVersionCode":  0,
-    "notes":  "- in Ranked, each Hirai species can only be fielded by one side — once picked, it\u0027s taken for your opponent\n- in Ranked, the two banned Hirai are always different species\n- if a Ranked draft leaves you nothing to pick, your Hirai is chosen at random with a rolling pick animation\n- tap your nameplate on Home to open your Profile: your avatar, name, level, current and best rank, matches, win rate, best win streak and go-to Hirai, for this season or all seasons\n- change your avatar to any Hirai you own, and change your name (the first change is free)\n- each Hirai species earns Power from your Ranked battles, adjusted for how strong your opponent was and how out-levelled you were\n- the Profile\u0027s Hirai page lists every species you\u0027ve played with its Power, matches and win rate\n- the Profile\u0027s History lists your last 20 battles: result, your team and bench, rank change and active synergies\n- and 10 more",
-    "publishedUtc":  "2026-12-02T17:47:17Z"
+    "notes":  "- the app is smaller: game content is downloaded at the first start, and only new or changed content after updates\n- new idle and defeat animations for every Hirai in every class\n- new idle and defeat animations for every Hirai in every class",
+    "publishedUtc":  "2026-12-03T13:00:04Z"
 }
