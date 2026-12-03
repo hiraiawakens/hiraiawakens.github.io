@@ -1,12 +1,12 @@
 {
     "server":  "dev",
     "versionName":  "0.1.0",
-    "versionCode":  14,
-    "tag":  "v0.1.0-b14",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b14/HiraiAwakens-0.1.0-b14.apk",
-    "sha256":  "a03f941a3122c12975fdd212e9c6978b8f8eaf20cc37eac96ec1f23c77b80564",
-    "size":  257142716,
+    "versionCode":  15,
+    "tag":  "v0.1.0-b15",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b15/HiraiAwakens-0.1.0-b15.apk",
+    "sha256":  "412a2e8f9d6234cbab9e19935562a7de7dd58a33f13ef1380cd8d1e1d029ce2f",
+    "size":  99769578,
     "minVersionCode":  0,
-    "notes":  "- the app is smaller: game content is downloaded at the first start, and only new or changed content after updates\n- new idle and defeat animations for every Hirai in every class\n- new idle and defeat animations for every Hirai in every class",
-    "publishedUtc":  "2026-12-03T13:00:04Z"
+    "notes":  "- Amaya\u0027s Held Back gives Energy whenever anyone acts with priority, from a card, passive or item\n- the Battle Rating counts damage, healing and Shields double, and a repeated status only once a round\n- items sell for 80% of their Daily Deals price, so selling never pays more than buying\n- cleaner Hirai outlines, with no light specks around their edges",
+    "publishedUtc":  "2026-12-03T16:06:40Z"
 }
