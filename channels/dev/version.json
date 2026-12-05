@@ -1,12 +1,12 @@
 {
     "server":  "dev",
     "versionName":  "0.1.0",
-    "versionCode":  16,
-    "tag":  "v0.1.0-b16",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b16/HiraiAwakens-0.1.0-b16.apk",
-    "sha256":  "32a182e48f66e2e47a27e971ba67e5c025d3bbba301542a3ebffb9d5af0afe6b",
-    "size":  99998965,
+    "versionCode":  17,
+    "tag":  "v0.1.0-b17",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b17/HiraiAwakens-0.1.0-b17.apk",
+    "sha256":  "eb1a024704d7b97ab484a6c8802d4844ca4e6295b0eaeea52393846b7ba086ae",
+    "size":  100115521,
     "minVersionCode":  0,
-    "notes":  "- a new profile: your record and streaks, your last 20 results, your go-to Hirai, most played trios and most active synergies, and the season you last reached your highest rank\n- for each Hirai, the profile shows its Power, record, average damage, stat points, classes, best partners and trios, positions, personalities, passives, held items and top cards by Suit, and draws it in its most-played class\n- your battle history shows each Hirai\u0027s position, the MVP, your opponent\u0027s team and benches, and your stars before and after, grouped by day with a Wins / Draws / Losses filter\n- your last 20 battles fill in your new profile stats the first time you open it",
-    "publishedUtc":  "2026-12-04T18:20:52Z"
+    "notes":  "- Leaderboards: a Rank board of every Ranked player and Hirai Power boards for each Hirai and for all Hirai, with the top 3 on a podium and gold, silver and bronze medals\n- the Hirai Power list shows your own Power for each Hirai and lists your strongest first\n- tap a Hirai on the Power boards to see its owner\u0027s numbers for that Hirai\n- tap a player on the leaderboards to see their profile, or use View Profile from a Hirai\u0027s Power ranking\n- the Season Rewards tip shows the Mythwyrm Top 100 bonus and the season-end rewards\n- Ranked battles are saved to your History again\n- Ranked battles were sometimes shown as Casual on the result page\n- Hirai Power boards are created correctly, and a score that couldn\u0027t be posted is posted again later\n- and 3 more",
+    "publishedUtc":  "2026-12-05T04:55:15Z"
 }
