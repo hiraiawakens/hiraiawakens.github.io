@@ -1,12 +1,12 @@
 {
     "server":  "advance",
     "versionName":  "0.1.0",
-    "versionCode":  17,
-    "tag":  "v0.1.0-b17",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b17/HiraiAwakens-0.1.0-b17.apk",
-    "sha256":  "eb1a024704d7b97ab484a6c8802d4844ca4e6295b0eaeea52393846b7ba086ae",
-    "size":  100115521,
+    "versionCode":  18,
+    "tag":  "v0.1.0-b18",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b18/HiraiAwakens-0.1.0-b18.apk",
+    "sha256":  "9d6d7fd5b94f2b5cb1ba7d93c27034fe8b1a4f62e584cdc3ee58df5fefbb6efa",
+    "size":  100125493,
     "minVersionCode":  0,
-    "notes":  "- Leaderboards: a Rank board of every Ranked player and Hirai Power boards for each Hirai and for all Hirai, with the top 3 on a podium and gold, silver and bronze medals\n- the Hirai Power list shows your own Power for each Hirai and lists your strongest first\n- tap a Hirai on the Power boards to see its owner\u0027s numbers for that Hirai\n- tap a player on the leaderboards to see their profile, or use View Profile from a Hirai\u0027s Power ranking\n- the Season Rewards tip shows the Mythwyrm Top 100 bonus and the season-end rewards\n- Ranked battles are saved to your History again\n- Ranked battles were sometimes shown as Casual on the result page\n- Hirai Power boards are created correctly, and a score that couldn\u0027t be posted is posted again later\n- and 3 more",
-    "publishedUtc":  "2026-12-05T05:06:20Z"
+    "notes":  "- the weekly \"Fill the daily bar\" task is now \"Log in on different days\" (5 days)\n- red bubbles show where something is ready to claim: a finished Awakening, a free Daily Deal, Marketplace offers, Road to Mythwyrm rewards and Daily, Weekly and Season task milestones\n- leaderboard rows show each player\u0027s current name and avatar, updated as soon as they change them\n- players with a rank or Hirai Power this season appear on the leaderboards without playing again\n- the daily Save Nurture task needs 1 point, and the weekly Level Up Hirai task needs 3",
+    "publishedUtc":  "2026-12-05T07:23:59Z"
 }
