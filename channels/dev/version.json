@@ -1,12 +1,12 @@
 {
     "server":  "dev",
     "versionName":  "0.1.0",
-    "versionCode":  18,
-    "tag":  "v0.1.0-b18",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b18/HiraiAwakens-0.1.0-b18.apk",
-    "sha256":  "9d6d7fd5b94f2b5cb1ba7d93c27034fe8b1a4f62e584cdc3ee58df5fefbb6efa",
-    "size":  100125493,
+    "versionCode":  19,
+    "tag":  "v0.1.0-b19",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b19/HiraiAwakens-0.1.0-b19.apk",
+    "sha256":  "5f190b2349f95f317067d443f9ee4f04d0685eb2449504865616462dc0bcb377",
+    "size":  100393345,
     "minVersionCode":  0,
-    "notes":  "- the weekly \"Fill the daily bar\" task is now \"Log in on different days\" (5 days)\n- red bubbles show where something is ready to claim: a finished Awakening, a free Daily Deal, Marketplace offers, Road to Mythwyrm rewards and Daily, Weekly and Season task milestones\n- leaderboard rows show each player\u0027s current name and avatar, updated as soon as they change them\n- players with a rank or Hirai Power this season appear on the leaderboards without playing again\n- the daily Save Nurture task needs 1 point, and the weekly Level Up Hirai task needs 3",
-    "publishedUtc":  "2026-12-05T07:03:33Z"
+    "notes":  "- a Glossary, opened from the book button on Home: the rules of the game in nine topics, every card as it looks in battle and every item in the game\n- the Glossary\u0027s Classes topic shows the class-advantage triangle and what each class and DOM card class adds to every stat\n- items of the same kind sit together when sorted by Type, in the Inventory and the Glossary\n- Mark and Veil show their descriptions\n- the Duelist 3-piece tooltip says it makes the target Vulnerable\n- rank tiers read \"3 stars each\" on the Road to Mythwyrm instead of showing a box",
+    "publishedUtc":  "2026-12-05T14:30:42Z"
 }
