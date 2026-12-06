@@ -1,12 +1,12 @@
 {
     "server":  "advance",
     "versionName":  "0.1.0",
-    "versionCode":  19,
-    "tag":  "v0.1.0-b19",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b19/HiraiAwakens-0.1.0-b19.apk",
-    "sha256":  "5f190b2349f95f317067d443f9ee4f04d0685eb2449504865616462dc0bcb377",
-    "size":  100393345,
+    "versionCode":  20,
+    "tag":  "v0.1.0-b20",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b20/HiraiAwakens-0.1.0-b20.apk",
+    "sha256":  "eb44cc74b4fa133b3c3701946496f3c0d64f2a9568000998ad0126cdfa0e6e2f",
+    "size":  100684561,
     "minVersionCode":  0,
-    "notes":  "- a Glossary, opened from the book button on Home: the rules of the game in nine topics, every card as it looks in battle and every item in the game\n- the Glossary\u0027s Classes topic shows the class-advantage triangle and what each class and DOM card class adds to every stat\n- items of the same kind sit together when sorted by Type, in the Inventory and the Glossary\n- Mark and Veil show their descriptions\n- the Duelist 3-piece tooltip says it makes the target Vulnerable\n- rank tiers read \"3 stars each\" on the Road to Mythwyrm instead of showing a box",
-    "publishedUtc":  "2026-12-05T14:32:51Z"
+    "notes":  "- the Raidex, opened from Home\u0027s bottom bar: research tasks for every Hirai, with Research Points and rewards, and a Raidex level with a reward at each of its 20 levels\n- owning a Hirai discovers it in the Raidex, and every new class you own it in unlocks a class reward\n- each Hirai has two role tasks, one for each of its roles, such as critical hits for Deadeyes and Shields broken for Duelists",
+    "publishedUtc":  "2026-12-06T14:11:12Z"
 }
