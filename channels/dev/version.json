@@ -1,12 +1,12 @@
 {
     "server":  "dev",
     "versionName":  "0.1.0",
-    "versionCode":  20,
-    "tag":  "v0.1.0-b20",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b20/HiraiAwakens-0.1.0-b20.apk",
-    "sha256":  "eb44cc74b4fa133b3c3701946496f3c0d64f2a9568000998ad0126cdfa0e6e2f",
-    "size":  100684561,
+    "versionCode":  21,
+    "tag":  "v0.1.0-b21",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b21/HiraiAwakens-0.1.0-b21.apk",
+    "sha256":  "cbd797368c686b3fa6172096e88a82eb6027b7bdafe7b2e75380ca6e7f2fc68a",
+    "size":  101019373,
     "minVersionCode":  0,
-    "notes":  "- the Raidex, opened from Home\u0027s bottom bar: research tasks for every Hirai, with Research Points and rewards, and a Raidex level with a reward at each of its 20 levels\n- owning a Hirai discovers it in the Raidex, and every new class you own it in unlocks a class reward\n- each Hirai has two role tasks, one for each of its roles, such as critical hits for Deadeyes and Shields broken for Duelists",
-    "publishedUtc":  "2026-12-06T12:45:36Z"
+    "notes":  "- Events, opened from Home: the events running now, a calendar of this week and next, and patch notes\n- Starfall Night: Ranked wins give double stars on weekday evenings and weekend afternoons\n- Forgefire Sale: forging costs half on Tuesdays\n- Dreamrush and Fair Winds: Awakening and Expedition timers run twice as fast, swapping between midweek and the weekend every week\n- the Masked Peddler sells rare wares for Coins every Monday, and the Keepsake Bazaar trades 2 Keepsakes for 1 Omni Keepsake on Fridays\n- Trials: a new Warden every week, alternating role and class trials, with three trial tasks and a Role Emblem or an attuned Mythic held item for beating the Warden\n- Hiraya Manawari and Season Kick-off: a login reward each day, and Hiraya Manawari\u0027s seventh lets you choose a Hirai\n- Trial rewards can\u0027t be refined or traded, and their details say so\n- and 8 more",
+    "publishedUtc":  "2026-12-08T10:15:31Z"
 }
