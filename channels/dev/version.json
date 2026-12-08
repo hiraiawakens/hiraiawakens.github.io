@@ -1,12 +1,12 @@
 {
     "server":  "dev",
     "versionName":  "0.1.0",
-    "versionCode":  22,
-    "tag":  "v0.1.0-b22",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b22/HiraiAwakens-0.1.0-b22.apk",
-    "sha256":  "011d5706518439d37e859235bc8cf034f39906dfcb38d7d89b8c61b65c02a874",
-    "size":  99707104,
+    "versionCode":  23,
+    "tag":  "v0.1.0-b23",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b23/HiraiAwakens-0.1.0-b23.apk",
+    "sha256":  "4f4f4f0786f803999fee71182150422525ea7ea86e161932f4a9cf4a00227b3d",
+    "size":  99707096,
     "minVersionCode":  0,
-    "notes":  "- a Warden\u0027s team window shows each Hirai\u0027s class, roles and held item as icons\n- redeem codes can be 8 to 15 letters or digits\n- the phone keyboard shows what you\u0027re typing in text boxes\n- patch notes open with the Developer\u0027s Note\n- Warden Hirai no longer hold items they can\u0027t use — Oracle\u0027s Eye goes to Hirai that crit, and Jaeck\u0027s Lura holds Thorn Crown instead of Merchant\u0027s Seal",
-    "publishedUtc":  "2026-12-08T11:32:04Z"
+    "notes":  "",
+    "publishedUtc":  "2026-12-08T17:42:26Z"
 }
