@@ -1,12 +1,12 @@
 {
     "server":  "advance",
     "versionName":  "0.1.0",
-    "versionCode":  21,
-    "tag":  "v0.1.0-b21",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b21/HiraiAwakens-0.1.0-b21.apk",
-    "sha256":  "cbd797368c686b3fa6172096e88a82eb6027b7bdafe7b2e75380ca6e7f2fc68a",
-    "size":  101019373,
+    "versionCode":  22,
+    "tag":  "v0.1.0-b22",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b22/HiraiAwakens-0.1.0-b22.apk",
+    "sha256":  "011d5706518439d37e859235bc8cf034f39906dfcb38d7d89b8c61b65c02a874",
+    "size":  99707104,
     "minVersionCode":  0,
-    "notes":  "- Events, opened from Home: the events running now, a calendar of this week and next, and patch notes\n- Starfall Night: Ranked wins give double stars on weekday evenings and weekend afternoons\n- Forgefire Sale: forging costs half on Tuesdays\n- Dreamrush and Fair Winds: Awakening and Expedition timers run twice as fast, swapping between midweek and the weekend every week\n- the Masked Peddler sells rare wares for Coins every Monday, and the Keepsake Bazaar trades 2 Keepsakes for 1 Omni Keepsake on Fridays\n- Trials: a new Warden every week, alternating role and class trials, with three trial tasks and a Role Emblem or an attuned Mythic held item for beating the Warden\n- Hiraya Manawari and Season Kick-off: a login reward each day, and Hiraya Manawari\u0027s seventh lets you choose a Hirai\n- Trial rewards can\u0027t be refined or traded, and their details say so\n- and 8 more",
-    "publishedUtc":  "2026-12-08T10:23:16Z"
+    "notes":  "- a Warden\u0027s team window shows each Hirai\u0027s class, roles and held item as icons\n- redeem codes can be 8 to 15 letters or digits\n- the phone keyboard shows what you\u0027re typing in text boxes\n- patch notes open with the Developer\u0027s Note\n- Warden Hirai no longer hold items they can\u0027t use — Oracle\u0027s Eye goes to Hirai that crit, and Jaeck\u0027s Lura holds Thorn Crown instead of Merchant\u0027s Seal",
+    "publishedUtc":  "2026-12-08T11:33:39Z"
 }
