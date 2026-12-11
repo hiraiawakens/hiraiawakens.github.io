@@ -1,12 +1,12 @@
 {
     "server":  "advance",
     "versionName":  "0.1.0",
-    "versionCode":  24,
-    "tag":  "v0.1.0-b24",
-    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b24/HiraiAwakens-0.1.0-b24.apk",
-    "sha256":  "9cca35d83cd460fff420d01cd748465869f9409d1788469280c42a3156b1af9c",
-    "size":  93980734,
+    "versionCode":  26,
+    "tag":  "v0.1.0-b26",
+    "apkUrl":  "https://github.com/hiraiawakens/hiraiawakens.github.io/releases/download/v0.1.0-b26/HiraiAwakens-0.1.0-b26.apk",
+    "sha256":  "482f89ea0a4e17c2d136d66e3beaeed012cd5542a0b8d9887fbcdebe7ca1538f",
+    "size":  93979066,
     "minVersionCode":  0,
-    "notes":  "- a replay can be closed at any time from the button where Ready usually is\n- a defeated Warden\u0027s reward is claimed from its Trial page, with the reward tile turning gold when it\u0027s ready\n- unclaimed Trial rewards, including a defeated Warden\u0027s item, arrive by Mail when the Trial ends\n- Starfall Night wins show +2 on the result\u0027s star chip\n- in battle the Hirai stand clear of the lower HUD, their HP plates sit closer to their heads, and a melee attacker\u0027s plate no longer covers its target\u0027s\n- HP plates are as wide as their Hirai, so a melee attacker\u0027s plate no longer covers its target\u0027s\n- new battle background and Ancient Terrain background",
-    "publishedUtc":  "2026-12-09T05:03:24Z"
+    "notes":  "- event rewards are revealed like Unveil prizes when claimed\n- the Glossary\u0027s personality letters line up in a defensive and an offensive column\n- status icons above a Hirai\u0027s HP plate are smaller, four to a row",
+    "publishedUtc":  "2026-12-11T07:34:48Z"
 }
